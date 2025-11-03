@@ -1,9 +1,17 @@
 # Introdução
 
-Texto descritivo apresentando a compreensão sobre extensão universitária discutido no microfundamento de nivelamento, relacionando a situação-problema da organização e ao sistema sociotécnico que será desenvolvido e implantado.
+Pet Groomer um aplicativo simples e intuitivo para agendamento de serviços de banho e tosa em pet shops. Com ele, clientes podem escolher datas, horários e serviços para seus pets, enquanto os estabelecimentos gerenciam sua agenda de forma prática e organizada.
 
 ## Problema
-Nesse momento o grupo deve apresentar a situação-problema (dor/oportunidade) do parceiro onde será desenvolvido sistema sociotécnico.
+* Agendamento manual: Muitos pet shops ainda dependem de ligações telefônicas ou anotações em papel, o que gera confusão e erros.
+
+ * Falta de organização: Sem um sistema centralizado, é fácil ocorrerem conflitos de horários e esquecimentos.
+
+ * Dificuldade para os clientes: Tutores têm pouca praticidade para marcar um horário, precisando ligar ou ir pessoalmente ao pet shop.
+
+ * Pouco controle do histórico: Sem registros digitais, fica difícil acompanhar o histórico de serviços prestados ao pet.
+
+ * Baixa fidelização: A ausência de lembretes e notificações reduz a frequência dos clientes.
 
 > **Links Úteis**:
 > - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
@@ -12,20 +20,34 @@ Nesse momento o grupo deve apresentar a situação-problema (dor/oportunidade) d
 
 ## Objetivos
 
-Aqui o grupo deve descrever os objetivos do trabalho indicando que o objetivo é aplicar os conceitos de extensão universitária no desenvolvimento de um sistema sociotécnico que impacte positivamente a comunidade.
+O Pet Groomer foi criado para ajudar pet shops a melhorar a experiência dos clientes e organizar os agendamentos de forma eficiente, economizando tempo e oferecendo praticidade no dia a dia.
 
 ## Justificativa
-
-Descreva as dores/dificuldades do parceiro que motivam trabalhar na construção da solução.
-
-> **Links Úteis**:
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+Muitos pet shops ainda fazem o agendamento e controle de serviços de forma manual (telefone, pessoalmente ou WhatsApp), o que gera erros, perda de informação e retrabalho. Existe a necessidade de uma forma forma centralizada de registrar os dados de clientes, pets e atendimentos.
 
 ## Relação com a Extensão Universitária
 
-Relacionar a situação-problema da organização com o impacto social esperado com a implantação do sistema sociotécnico.
-Apresentar aqui como este projeto extensionista transforma a realidade do parceiro e dos alunos.
+Este projeto está diretamente ligado às práticas de extensão universitária, pois integra conhecimento acadêmico com necessidades reais da comunidade.
 
+Através do desenvolvimento do aplicativo, os estudantes aplicam conteúdos aprendidos em sala de aula — como programação, design de interfaces, banco de dados e gestão de projetos — para criar uma solução tecnológica que beneficia tanto empreendedores locais quanto tutores de animais.
+
+Além disso, o projeto:
+
+* Promove aprendizado prático ao envolver alunos no desenvolvimento de um sistema real.
+
+* Contribui para o bem-estar animal ao facilitar o acesso a serviços de banho e tosa.
+
+* Fortalece a relação universidade-comunidade, oferecendo inovação ao setor pet.
+
+* Estimula empreendedorismo e inovação tecnológica, gerando impacto social e econômico.
 ## Descrição do Parceiro
 
-Apresente uma descrição resumida sobre a organização onde o projeto será desenvolvido para que possa ser compreendido o cenário do sistema sociotécnico.
+Frontend: React Native (ou React, se for web)
+
+Backend: Node.js com Express
+
+Banco de Dados: MongoDB / MySQL / Firebase (especificar)
+
+API RESTful: Para integração entre front e back
+
+Autenticação: JWT ou Firebase Auth
